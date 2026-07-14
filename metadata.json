@@ -1,0 +1,6 @@
+{
+  "name": "فروشگاه بزرگ مدرن",
+  "description": "یک فروشگاه اینترنتی کاملاً حرفه‌ای و مدرن با پشتیبانی از راست‌چین (RTL)، حالت تیره و روشن، پنل مدیریت، پنل فروشندگان و پشتیبانی هوشمند هوش مصنوعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
